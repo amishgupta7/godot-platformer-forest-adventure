@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3 uid="uid://c5vtutsb2qeu2"]
+
+[ext_resource type="Script" uid="uid://buubwscf2m1pm" path="res://Events.gd" id="1_kb4ov"]
+
+[node name="LevelCompleted" type="ColorRect"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.560784, 0, 1)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 2
+offset_left = 278.0
+offset_top = 182.0
+offset_right = 412.0
+offset_bottom = 205.0
+scale = Vector2(4.67874, 4.28036)
+text = "Level Completed!"
+script = ExtResource("1_kb4ov")

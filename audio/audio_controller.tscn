@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://bvbb7pmohd86f"]
+
+[ext_resource type="Script" uid="uid://biv4y0ed65fyw" path="res://audio/audio_controller.gd" id="1_aufy8"]
+[ext_resource type="AudioStream" uid="uid://21fcjwep5int" path="res://audio/FreeSFX/GameSFX/Music/Nes Style/Retro Music Loop - PV8 - NES Style 01.wav" id="2_blxgy"]
+[ext_resource type="AudioStream" uid="uid://b6sitps43euwg" path="res://audio/FreeSFX/GameSFX/Bounce Jump/Retro Jump Classic 08.wav" id="3_xujww"]
+[ext_resource type="AudioStream" uid="uid://6a13yibu7meg" path="res://audio/FreeSFX/GameSFX/Music/Success/Retro Success Melody 01 - sawtooth lead 1.wav" id="4_vys8g"]
+
+[node name="AudioController" type="Node2D"]
+script = ExtResource("1_aufy8")
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_blxgy")
+
+[node name="Jump" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_xujww")
+pitch_scale = 1.75
+
+[node name="EndLevel" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_vys8g")
+volume_db = 7.0
+pitch_scale = 1.5
